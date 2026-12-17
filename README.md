@@ -1,7 +1,7 @@
 # Windows Security Event Log Analysis Lab
 
 ## Overview
-Simulated local user activity, authentication attempts, and privilege events on a local Windows 10 host (`DESKTOP-G808G7U`) and analyzed Windows Security logs in Event Viewer from a SOC triage perspective.
+Simulated local user activity, authentication attempts, and privilege events on a local Windows 10 host  and analyzed Windows Security logs in Event Viewer from a SOC triage perspective.
 
 ## Observed Event IDs
 - **4625 (Audit Failure - Logon):** Failed logon attempts triggered via `runas` with invalid credentials.
